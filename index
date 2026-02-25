@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English B1 Study & Exam App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .correct-input {
+            border-color: #10b981 !important;
+            background-color: #d1fae5 !important;
+        }
+        .incorrect-input {
+            border-color: #ef4444 !important;
+            background-color: #fee2e2 !important;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">📚 B1 English Mastery</h1>
+            <nav class="hidden md:flex space-x-4 text-sm font-semibold">
+                <a href="#vocabulary" class="hover:text-blue-200">Vocabulary</a>
+                <a href="#say-tell" class="hover:text-blue-200">Say vs Tell</a>
+                <a href="#connectors" class="hover:text-blue-200">Connectors</a>
+                <a href="#exam" class="bg-white text-blue-600 px-3 py-1 rounded shadow hover:bg-gray-100">Take Exam</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 space-y-12 max-w-5xl">
+
+        <!-- Vocabulary Section -->
+        <section id="vocabulary" class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-blue-700 mb-6 border-b-2 border-blue-100 pb-2">1. Vocabulary & Word Power (TELL)</h2>
+            <p class="mb-4 text-gray-600">Vocabulario extraído del artículo sobre la memoria y expresiones clave de nivel B1.</p>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-blue-50 text-blue-800">
+                            <th class="p-3 border-b-2 border-blue-200">Word / Expression</th>
+                            <th class="p-3 border-b-2 border-blue-200">Synonym / Meaning</th>
+                            <th class="p-3 border-b-2 border-blue-200">Spanish</th>
+                            <th class="p-3 border-b-2 border-blue-200">Example Sentence</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-gray-200">
+                        <!-- Text Vocab -->
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Contestant</td>
+                            <td class="p-3 text-gray-600">Participant / Competitor</td>
+                            <td class="p-3 text-gray-600">Concursante</td>
+                            <td class="p-3 italic">The contestants demonstrate their memory skills.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Skill</td>
+                            <td class="p-3 text-gray-600">Ability / Talent</td>
+                            <td class="p-3 text-gray-600">Habilidad</td>
+                            <td class="p-3 italic">Memory is a very useful skill for exams.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Achieve</td>
+                            <td class="p-3 text-gray-600">Accomplish / Reach</td>
+                            <td class="p-3 text-gray-600">Lograr / Alcanzar</td>
+                            <td class="p-3 italic">They train hard to achieve amazing results.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Short-term / Long-term</td>
+                            <td class="p-3 text-gray-600">Temporary / Permanent</td>
+                            <td class="p-3 text-gray-600">A corto / largo plazo</td>
+                            <td class="p-3 italic">Information moves from short-term to long-term memory.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Recall</td>
+                            <td class="p-3 text-gray-600">Remember</td>
+                            <td class="p-3 text-gray-600">Recordar</td>
+                            <td class="p-3 italic">She can perfectly recall what she wore yesterday.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Advantage</td>
+                            <td class="p-3 text-gray-600">Benefit</td>
+                            <td class="p-3 text-gray-600">Ventaja</td>
+                            <td class="p-3 italic">Having a perfect memory isn't always an advantage.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 font-semibold text-gray-800">Relive</td>
+                            <td class="p-3 text-gray-600">Experience again</td>
+                            <td class="p-3 text-gray-600">Revivir (experiencias)</td>
+                            <td class="p-3 italic">She constantly relives negative emotions from her past.</td>
+                        </tr>
+                        <!-- Word Power: Tell -->
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell a joke</td>
+                            <td class="p-3 text-gray-600">Say something funny</td>
+                            <td class="p-3 text-gray-600">Contar un chiste</td>
+                            <td class="p-3 italic">My uncle always tells a joke at dinner.</td>
+                        </tr>
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell tales</td>
+                            <td class="p-3 text-gray-600">Spread gossip / snitch</td>
+                            <td class="p-3 text-gray-600">Contar chismes / ser chivato</td>
+                            <td class="p-3 italic">Please don't tell tales about your classmates.</td>
+                        </tr>
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell a lie</td>
+                            <td class="p-3 text-gray-600">Say something untrue</td>
+                            <td class="p-3 text-gray-600">Decir una mentira</td>
+                            <td class="p-3 italic">It is wrong to tell a lie to your parents.</td>
+                        </tr>
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell the truth</td>
+                            <td class="p-3 text-gray-600">Be honest</td>
+                            <td class="p-3 text-gray-600">Decir la verdad</td>
+                            <td class="p-3 italic">Promise me that you will tell the truth.</td>
+                        </tr>
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell the time</td>
+                            <td class="p-3 text-gray-600">Read a clock</td>
+                            <td class="p-3 text-gray-600">Decir la hora</td>
+                            <td class="p-3 italic">Can you tell the time? I left my watch at home.</td>
+                        </tr>
+                        <tr class="bg-yellow-50 hover:bg-yellow-100 transition-colors">
+                            <td class="p-3 font-semibold text-yellow-800">Tell the difference</td>
+                            <td class="p-3 text-gray-600">Distinguish between things</td>
+                            <td class="p-3 text-gray-600">Notar la diferencia / distinguir</td>
+                            <td class="p-3 italic">They are twins; I can't tell the difference between them.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Say vs Tell Section -->
+        <section id="say-tell" class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-green-700 mb-6 border-b-2 border-green-100 pb-2">2. The Difference: SAY vs TELL</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-green-50 p-6 rounded-lg border border-green-200">
+                    <h3 class="text-xl font-bold text-green-800 mb-3">SAY</h3>
+                    <p class="text-gray-700 mb-4">Se enfoca en <strong>las palabras</strong> que alguien pronuncia. No necesita ir seguido de la persona a la que se le habla (objeto indirecto).</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                        <li><strong>Estructura:</strong> Say + (that) + clause</li>
+                        <li><strong>Excepción:</strong> Si quieres mencionar a la persona, debes usar <em>"to"</em> (say <strong>to</strong> someone).</li>
+                    </ul>
+                    <div class="mt-4 p-3 bg-white rounded shadow-sm italic text-sm text-gray-700">
+                        "She <strong>said</strong> (that) she was tired."<br>
+                        "He <strong>said</strong> hello <strong>to</strong> me."
+                    </div>
+                </div>
+                <div class="bg-indigo-50 p-6 rounded-lg border border-indigo-200">
+                    <h3 class="text-xl font-bold text-indigo-800 mb-3">TELL</h3>
+                    <p class="text-gray-700 mb-4">Se enfoca en <strong>dar información a alguien</strong>. <strong>Obligatoriamente</strong> debe ir seguido de la persona a la que se le habla (me, you, him, Mary, us...).</p>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-600">
+                        <li><strong>Estructura:</strong> Tell + someone + (that) + clause</li>
+                        <li>También se usa para dar órdenes: Tell + someone + to do something.</li>
+                    </ul>
+                    <div class="mt-4 p-3 bg-white rounded shadow-sm italic text-sm text-gray-700">
+                        "She <strong>told me</strong> (that) she was tired."<br>
+                        "The teacher <strong>told us</strong> to be quiet."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connectors Section -->
+        <section id="connectors" class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-purple-700 mb-6 border-b-2 border-purple-100 pb-2">3. Connectors of Cause and Consequence</h2>
+            <p class="mb-6 text-gray-600">Los conectores unen ideas. Los de <strong>causa</strong> explican <em>por qué</em> ocurre algo. Los de <strong>consecuencia</strong> explican el <em>resultado</em> de una acción.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Cause -->
+                <div>
+                    <h3 class="text-xl font-bold text-purple-800 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Cause (Causa)
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="bg-gray-50 p-4 rounded-md border border-gray-200">
+                            <strong>Because / Since / As</strong> (Porque, ya que, como)
+                            <p class="text-sm text-gray-600 mt-1">Van seguidos de una oración completa (Sujeto + Verbo).</p>
+                            <p class="text-sm italic text-purple-700 mt-1">"We stayed at home <strong>because / since</strong> it was raining."</p>
+                        </li>
+                        <li class="bg-gray-50 p-4 rounded-md border border-gray-200">
+                            <strong>Because of / Due to</strong> (Debido a, a causa de)
+                            <p class="text-sm text-gray-600 mt-1">Van seguidos de un sustantivo (Noun) o pronombre, NO de una oración completa.</p>
+                            <p class="text-sm italic text-purple-700 mt-1">"The flight was cancelled <strong>due to</strong> the bad weather."</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Consequence -->
+                <div>
+                    <h3 class="text-xl font-bold text-purple-800 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        Consequence (Consecuencia)
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="bg-gray-50 p-4 rounded-md border border-gray-200">
+                            <strong>So</strong> (Así que, por lo tanto)
+                            <p class="text-sm text-gray-600 mt-1">Une dos ideas en la misma oración. Es informal y muy común.</p>
+                            <p class="text-sm italic text-purple-700 mt-1">"I didn't have money, <strong>so</strong> I couldn't buy it."</p>
+                        </li>
+                        <li class="bg-gray-50 p-4 rounded-md border border-gray-200">
+                            <strong>Therefore / Consequently / As a result</strong> (Por lo tanto, en consecuencia, como resultado)
+                            <p class="text-sm text-gray-600 mt-1">Más formales. Suelen ir al principio de una nueva oración (tras punto o punto y coma) seguidos de una coma.</p>
+                            <p class="text-sm italic text-purple-700 mt-1">"She studied very hard. <strong>As a result,</strong> she passed easily."</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Extra info from the text -->
+            <div class="mt-6 bg-blue-50 p-4 rounded-md border-l-4 border-blue-500">
+                <p class="text-sm text-blue-800">
+                    <strong>¡Ojo al artículo! (Connectors of Purpose):</strong> En el texto aparecen también conectores de <strong>propósito</strong> (para qué se hace algo): <em>in order to, so as to</em> (para) y sus formas negativas <em>in order not to, so as not to</em> (para no). 
+                    Ej: "We practice <strong>so as to</strong> improve."
+                </p>
+            </div>
+        </section>
+
+        <!-- Exam Section -->
+        <section id="exam" class="bg-gray-800 text-white rounded-xl shadow-2xl p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-center mb-2">Final Exam: Test Your Knowledge!</h2>
+            <p class="text-gray-300 text-center mb-8">Completa todas las secciones. Al final se mostrará tu nota parcial y total. ¡Suerte!</p>
+
+            <form id="examForm" onsubmit="return evaluateExam(event)">
+                
+                <!-- Student Details -->
+                <div class="bg-gray-700 p-6 rounded-lg mb-8 border border-gray-600">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-300">Student Details</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Nombre *</label>
+                            <input type="text" id="stuName" required class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-600 focus:outline-none focus:border-blue-400 text-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Apellidos *</label>
+                            <input type="text" id="stuSurname" required class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-600 focus:outline-none focus:border-blue-400 text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 1: Vocabulary -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-2 text-yellow-400">Part 1: Vocabulary (Fill in the blanks)</h3>
+                    <p class="text-sm text-gray-400 mb-4">Escribe la palabra correcta en inglés. (5 puntos)</p>
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>1. When you participate in a competition, you are a</span>
+                            <input type="text" data-answer="contestant,contestants" class="exam-input w-32 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-yellow-400" required>.
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>2. Memory that lasts only a few seconds is called</span>
+                            <input type="text" data-answer="short,shortterm,short-term" class="exam-input w-32 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-yellow-400" required><span>-term memory.</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>3. A benefit or a positive point of something is an</span>
+                            <input type="text" data-answer="advantage" class="exam-input w-32 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-yellow-400" required>.
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>4. To experience a past event again in your mind is to</span>
+                            <input type="text" data-answer="relive" class="exam-input w-32 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-yellow-400" required><span>it.</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>5. A synonym for 'remember' is</span>
+                            <input type="text" data-answer="recall" class="exam-input w-32 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-yellow-400" required>.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 2: Say vs Tell & Word Power -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-2 text-green-400">Part 2: Say, Tell & Expressions (Fill in the blanks)</h3>
+                    <p class="text-sm text-gray-400 mb-4">Escribe la palabra correcta (say, tell, said, told). (5 puntos)</p>
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>1. Can you</span>
+                            <input type="text" data-answer="tell" class="exam-input w-24 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-green-400" required><span>me the time, please?</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>2. She</span>
+                            <input type="text" data-answer="said" class="exam-input w-24 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-green-400" required><span>that she was very tired yesterday.</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>3. I promise I will always</span>
+                            <input type="text" data-answer="tell" class="exam-input w-24 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-green-400" required><span>the truth.</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>4. The teacher</span>
+                            <input type="text" data-answer="told" class="exam-input w-24 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-green-400" required><span>us to open our books.</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span>5. What did he</span>
+                            <input type="text" data-answer="say" class="exam-input w-24 px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white text-center focus:outline-none focus:border-green-400" required><span>to you when you met him?</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 3: Connectors -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-2 text-purple-400">Part 3: Connectors (Multiple Choice)</h3>
+                    <p class="text-sm text-gray-400 mb-4">Selecciona el conector correcto. (5 puntos)</p>
+                    <div class="space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>1. We stayed inside</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-purple-400" data-answer="because of" required>
+                                <option value="" disabled selected>Select...</option>
+                                <option value="because of">because of</option>
+                                <option value="since">since</option>
+                                <option value="therefore">therefore</option>
+                            </select>
+                            <span>the heavy rain.</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>2. She studied very hard;</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-purple-400" data-answer="as a result" required>
+                                <option value="" disabled selected>Select...</option>
+                                <option value="due to">due to</option>
+                                <option value="as a result">as a result</option>
+                                <option value="because">because</option>
+                            </select>
+                            <span>, she passed the exam easily.</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-purple-400" data-answer="since" required>
+                                <option value="" disabled selected>Select...</option>
+                                <option value="since">Since</option>
+                                <option value="therefore">Therefore</option>
+                                <option value="because of">Because of</option>
+                            </select>
+                            <span>it was late, we decided to go to bed.</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>4. He didn't have enough money,</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-purple-400" data-answer="so" required>
+                                <option value="" disabled selected>Select...</option>
+                                <option value="so">so</option>
+                                <option value="as">as</option>
+                                <option value="due to">due to</option>
+                            </select>
+                            <span>he couldn't buy the phone.</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>5. The match was cancelled</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-purple-400" data-answer="due to" required>
+                                <option value="" disabled selected>Select...</option>
+                                <option value="due to">due to</option>
+                                <option value="because">because</option>
+                                <option value="consequently">consequently</option>
+                            </select>
+                            <span>the bad weather.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 4: Modals & Perfect Modals -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-2 text-pink-400">Part 4: Modals & Perfect Modals (Multiple Choice)</h3>
+                    <p class="text-sm text-gray-400 mb-4">Elige la ÚNICA opción correcta según el contexto de la frase. (10 puntos)</p>
+                    <div class="space-y-4">
+                        
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>1. The streets are completely wet. It</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="must have" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="must have">must have</option>
+                                <option value="can't have">can't have</option>
+                                <option value="should have">should have</option>
+                            </select>
+                            <span>rained last night. (Deducción lógica pasada)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>2. You</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="mustn't" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="mustn't">mustn't</option>
+                                <option value="don't have to">don't have to</option>
+                                <option value="shouldn't">shouldn't</option>
+                            </select>
+                            <span>smoke in a hospital. It's forbidden by law. (Prohibición)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>3. I</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="might" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="might">might</option>
+                                <option value="must">must</option>
+                                <option value="can't">can't</option>
+                            </select>
+                            <span>go to the party, but I'm not completely sure yet. (Posibilidad)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>4. You</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="should" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="should">should</option>
+                                <option value="might">might</option>
+                                <option value="have to">have to</option>
+                            </select>
+                            <span>study more if you want to pass. (Consejo)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>5. She</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="could" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="could">could</option>
+                                <option value="must">must</option>
+                                <option value="can't">can't</option>
+                            </select>
+                            <span>have left her keys at the office, but she isn't sure. (Posibilidad en el pasado)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>6. We</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="have to" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="have to">have to</option>
+                                <option value="might">might</option>
+                                <option value="should">should</option>
+                            </select>
+                            <span>wear a uniform at my school. It's the strict rule. (Obligación externa)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>7. He</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="should have" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="should have">should have</option>
+                                <option value="must have">must have</option>
+                                <option value="can't have">can't have</option>
+                            </select>
+                            <span>studied harder; he failed the terrible test. (Arrepentimiento / Crítica pasada)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>8. You</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="don't need to" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="don't need to">don't need to</option>
+                                <option value="mustn't">mustn't</option>
+                                <option value="shouldn't">shouldn't</option>
+                            </select>
+                            <span>bring a towel, the hotel provides them. (Ausencia de obligación)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>9. When she was five, she</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="could" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="could">could</option>
+                                <option value="should">should</option>
+                                <option value="might">might</option>
+                            </select>
+                            <span>play the piano beautifully. (Habilidad en el pasado)</span>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center gap-2">
+                            <span>10. They</span>
+                            <select class="exam-select px-2 py-1 rounded bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-pink-400" data-answer="must" required>
+                                <option value="" disabled selected>...</option>
+                                <option value="must">must</option>
+                                <option value="can't">can't</option>
+                                <option value="shouldn't">shouldn't</option>
+                            </select>
+                            <span>be brothers, they look exactly the same! (Deducción lógica presente)</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="text-center mt-10">
+                    <button type="submit" class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105">
+                        Terminar y Corregir
+                    </button>
+                </div>
+            </form>
+
+            <!-- Results Section -->
+            <div id="resultsArea" class="hidden mt-10 p-6 bg-white rounded-xl shadow border-2 border-blue-500 text-gray-800">
+                <h3 class="text-2xl font-bold text-center text-blue-700 mb-4" id="resultNameTitle">Resultados</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 text-center">
+                    <div class="p-3 bg-gray-100 rounded">
+                        <p class="text-xs text-gray-500 uppercase tracking-wide">Part 1 (Vocab)</p>
+                        <p class="text-xl font-bold" id="scoreP1">0/5</p>
+                    </div>
+                    <div class="p-3 bg-gray-100 rounded">
+                        <p class="text-xs text-gray-500 uppercase tracking-wide">Part 2 (Say/Tell)</p>
+                        <p class="text-xl font-bold" id="scoreP2">0/5</p>
+                    </div>
+                    <div class="p-3 bg-gray-100 rounded">
+                        <p class="text-xs text-gray-500 uppercase tracking-wide">Part 3 (Connectors)</p>
+                        <p class="text-xl font-bold" id="scoreP3">0/5</p>
+                    </div>
+                    <div class="p-3 bg-gray-100 rounded">
+                        <p class="text-xs text-gray-500 uppercase tracking-wide">Part 4 (Modals)</p>
+                        <p class="text-xl font-bold" id="scoreP4">0/10</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <p class="text-lg text-gray-600">Nota Final</p>
+                    <p class="text-5xl font-extrabold text-blue-600" id="totalScore">0/25</p>
+                    <p class="mt-4 text-sm text-gray-500" id="feedbackMessage"></p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-gray-400 py-6 text-center mt-12">
+        <p>&copy; 2026 B1 English Mastery. Educational App.</p>
+    </footer>
+
+    <script>
+        // Normaliza el texto ingresado por el usuario (ignora mayúsculas, acentos, puntuación)
+        function normalizeText(text) {
+            return text.toLowerCase()
+                       .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // remove accents
+                       .replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, "") // remove punctuation
+                       .replace(/\s{2,}/g, " ") // remove extra spaces
+                       .trim();
+        }
+
+        function evaluateExam(event) {
+            event.preventDefault(); // Evita recargar la página
+
+            // Obtener datos del alumno
+            const name = document.getElementById('stuName').value.trim();
+            const surname = document.getElementById('stuSurname').value.trim();
+
+            if (!name || !surname) {
+                alert("Por favor, introduce tu nombre y apellidos.");
+                return false;
+            }
+
+            // Variables para puntuaciones
+            let scores = {
+                p1: 0, p1Total: 5,
+                p2: 0, p2Total: 5,
+                p3: 0, p3Total: 5,
+                p4: 0, p4Total: 10
+            };
+
+            // Evaluar inputs (Fill in the blanks)
+            const inputs = document.querySelectorAll('.exam-input');
+            let inputIndex = 0;
+            inputs.forEach(input => {
+                const userVal = normalizeText(input.value);
+                const allowedAnswers = input.getAttribute('data-answer').split(',').map(normalizeText);
+                
+                let isCorrect = false;
+                if (allowedAnswers.includes(userVal)) {
+                    isCorrect = true;
+                    // Determinar a qué parte pertenece por el índice
+                    if (inputIndex < 5) scores.p1++;
+                    else if (inputIndex < 10) scores.p2++;
+                }
+
+                // Feedback visual sin dar la respuesta correcta
+                input.classList.remove('correct-input', 'incorrect-input');
+                if (isCorrect) {
+                    input.classList.add('correct-input');
+                } else {
+                    input.classList.add('incorrect-input');
+                }
+                
+                inputIndex++;
+            });
+
+            // Evaluar Selects (Multiple choice)
+            const selects = document.querySelectorAll('.exam-select');
+            let selectIndex = 0;
+            selects.forEach(select => {
+                const userVal = select.value;
+                const expected = select.getAttribute('data-answer');
+                
+                let isCorrect = false;
+                if (userVal === expected) {
+                    isCorrect = true;
+                    if (selectIndex < 5) scores.p3++;
+                    else scores.p4++;
+                }
+
+                // Feedback visual
+                select.classList.remove('correct-input', 'incorrect-input');
+                if (isCorrect) {
+                    select.classList.add('correct-input');
+                } else {
+                    select.classList.add('incorrect-input');
+                }
+
+                selectIndex++;
+            });
+
+            // Calcular nota total
+            const totalScore = scores.p1 + scores.p2 + scores.p3 + scores.p4;
+            const maxScore = scores.p1Total + scores.p2Total + scores.p3Total + scores.p4Total;
+
+            // Mostrar resultados
+            document.getElementById('resultNameTitle').innerText = `Resultados de ${name} ${surname}`;
+            
+            document.getElementById('scoreP1').innerText = `${scores.p1}/${scores.p1Total}`;
+            document.getElementById('scoreP2').innerText = `${scores.p2}/${scores.p2Total}`;
+            document.getElementById('scoreP3').innerText = `${scores.p3}/${scores.p3Total}`;
+            document.getElementById('scoreP4').innerText = `${scores.p4}/${scores.p4Total}`;
+            
+            document.getElementById('totalScore').innerText = `${totalScore}/${maxScore}`;
+
+            // Mensaje de feedback según la nota
+            const percentage = (totalScore / maxScore) * 100;
+            const feedbackEl = document.getElementById('feedbackMessage');
+            if (percentage === 100) {
+                feedbackEl.innerHTML = "¡Excelente! Perfect score! 🌟";
+                feedbackEl.className = "mt-4 text-lg font-bold text-green-600";
+            } else if (percentage >= 70) {
+                feedbackEl.innerHTML = "¡Muy bien hecho! Tienes un buen dominio del nivel B1. 👍";
+                feedbackEl.className = "mt-4 text-lg font-bold text-blue-600";
+            } else if (percentage >= 50) {
+                feedbackEl.innerHTML = "Aprobado. Repasa un poco más la teoría para mejorar tus fallos. 📚";
+                feedbackEl.className = "mt-4 text-lg font-bold text-yellow-600";
+            } else {
+                feedbackEl.innerHTML = "Necesitas seguir practicando. ¡Revisa la teoría arriba e inténtalo de nuevo! 💪";
+                feedbackEl.className = "mt-4 text-lg font-bold text-red-600";
+            }
+
+            // Mostrar el área de resultados y hacer scroll hacia ella
+            const resultsArea = document.getElementById('resultsArea');
+            resultsArea.classList.remove('hidden');
+            resultsArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+            return false;
+        }
+    </script>
+</body>
+</html>
